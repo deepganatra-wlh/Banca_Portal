@@ -1,0 +1,9 @@
+flask
+pandas
+numpy
+openpyxl
+pyxlsb
+xlrd
+werkzeug
+requests
+gunicorn

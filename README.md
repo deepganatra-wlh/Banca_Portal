@@ -1,3 +1,13 @@
+---
+title: Banca Portal
+emoji: 📊
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # Grid Processor Portal
 
 A two-mode web portal for converting commission grid Excel files to structured CSV output — with column mapping, detriff range expansion, RTO code integration, transformations, and a dedicated SK Finance processor.
